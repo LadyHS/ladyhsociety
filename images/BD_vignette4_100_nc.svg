@@ -7,28 +7,28 @@
     <title>4</title>
     <g transform="matrix(0.240476, 0, 0, 0.240476, -89.771507, 620.7854)" style="">
       <title>Graph</title>
-      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 829.469 154.956 L 710.436 188.435 L 457.489 219.433 L 471.129 435.181 L 544.285 357.065"/>
-      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 463.689 538.096 L 472.369 428.982 L 177.265 536.856 L 319.857 672.008 L 254.14 893.956"/>
-      <path style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0); stroke-width: 8px;" d="M 42.112 892.717 L 314.897 669.529"/>
-      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 168.585 528.176 L 91.709 390.544 L 256.62 278.95 L 168.585 528.176 Z"/>
-      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 56.991 133.878 L 173.545 133.878 L 459.969 221.913"/>
-      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 373.174 78.081 L 152.466 131.398 L 257.86 300.029"/>
-      <path style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0); stroke-width: 8px;" d="M 686.877 76.841 L 709.827 188.685"/>
-      <circle style="fill: rgb(246, 152, 0);" cx="459.39" cy="222.161" r="40.309"/>
-      <circle style="fill: rgb(246, 152, 0);" cx="257.722" cy="290.741" r="36.914"/>
-      <circle style="fill: rgb(246, 152, 0);" cx="156.548" cy="136.604" r="30.124"/>
-      <circle style="fill: rgb(69, 255, 162);" cx="830.135" cy="154.258" r="30.124"/>
-      <circle style="fill: rgb(246, 152, 0);" cx="471.613" cy="431.298" r="27.408"/>
-      <circle style="fill: rgb(246, 152, 0);" cx="174.882" cy="541.978" r="32.161"/>
-      <circle style="fill: rgb(246, 152, 0);" cx="313.402" cy="673.708" r="23.334"/>
-      <circle style="fill: rgb(69, 255, 162);" cx="94.078" cy="394.631" r="26.05"/>
-      <circle style="fill: rgb(69, 255, 162);" cx="463.976" cy="538.001" r="14.979"/>
-      <circle style="fill: rgb(252, 119, 83);" cx="254.453" cy="892.362" r="14.979"/>
-      <circle style="fill: rgb(252, 119, 83);" cx="38.462" cy="901.144" r="14.979"/>
-      <circle style="fill: rgb(252, 119, 83);" cx="554.605" cy="347.184" r="14.979"/>
-      <circle style="fill: rgb(69, 255, 162);" cx="686.699" cy="78.004" r="14.979"/>
-      <circle style="fill: rgb(252, 119, 83);" cx="371.463" cy="78.004" r="14.979"/>
-      <circle style="fill: rgb(252, 119, 83);" cx="52.474" cy="131.294" r="14.979"/>
+      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 829.469 154.956 L 710.436 188.435 L 457.489 219.433 L 471.129 435.181 L 544.285 357.065"./>
+      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 463.689 538.096 L 472.369 428.982 L 177.265 536.856 L 319.857 672.008 L 254.14 893.956"./>
+      <path style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0); stroke-width: 8px;" d="M 42.112 892.717 L 314.897 669.529"./>
+      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 168.585 528.176 L 91.709 390.544 L 256.62 278.95 L 168.585 528.176 Z"./>
+      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 56.991 133.878 L 173.545 133.878 L 459.969 221.913"./>
+      <path style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 8px;" d="M 373.174 78.081 L 152.466 131.398 L 257.86 300.029"./>
+      <path style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0); stroke-width: 8px;" d="M 686.877 76.841 L 709.827 188.685"./>
+      <circle style="fill: rgb(246, 152, 0);" cx="459.39" cy="222.161" r="40.309"./>
+      <circle style="fill: rgb(246, 152, 0);" cx="257.722" cy="290.741" r="36.914"./>
+      <circle style="fill: rgb(246, 152, 0);" cx="156.548" cy="136.604" r="30.124"./>
+      <circle style="fill: rgb(69, 255, 162);" cx="830.135" cy="154.258" r="30.124"./>
+      <circle style="fill: rgb(246, 152, 0);" cx="471.613" cy="431.298" r="27.408"./>
+      <circle style="fill: rgb(246, 152, 0);" cx="174.882" cy="541.978" r="32.161"./>
+      <circle style="fill: rgb(246, 152, 0);" cx="313.402" cy="673.708" r="23.334"./>
+      <circle style="fill: rgb(69, 255, 162);" cx="94.078" cy="394.631" r="26.05"./>
+      <circle style="fill: rgb(69, 255, 162);" cx="463.976" cy="538.001" r="14.979"./>
+      <circle style="fill: rgb(252, 119, 83);" cx="254.453" cy="892.362" r="14.979"./>
+      <circle style="fill: rgb(252, 119, 83);" cx="38.462" cy="901.144" r="14.979"./>
+      <circle style="fill: rgb(252, 119, 83);" cx="554.605" cy="347.184" r="14.979"./>
+      <circle style="fill: rgb(69, 255, 162);" cx="686.699" cy="78.004" r="14.979"./>
+      <circle style="fill: rgb(252, 119, 83);" cx="371.463" cy="78.004" r="14.979"./>
+      <circle style="fill: rgb(252, 119, 83);" cx="52.474" cy="131.294" r="14.979"./>
     </g>
     <path style="fill: rgb(255, 195, 99);" d="M 246.268 623.302 L 369.785 623.302 L 362.328 975.207 L 206.579 973.713 L 133.544 851.721 L 145.863 760.226 L 189.86 717.671 L 246.268 623.302 Z">
       <title>couleur côté empowerment</title>
@@ -43,19 +43,19 @@
       </path>
       <g>
         <title>bandana</title>
-        <path style="stroke-width: 7.38342px; fill: rgb(228, 87, 0);" d="M 1903.304 458.298 C 1898.286 477.169 1915.96 500.274 1916.241 498.402 C 1924.78 403.25 1946.194 377.85 1962.813 363.86 C 1985.198 340.458 2026.822 355.519 2042.793 370.192 C 2082.425 414.737 2076.01 497.809 2076.01 500.989 C 2075.328 513.794 2047.574 532.13 2047.549 532.038 C 2132.215 529.085 2114.61 414.381 2114.173 398.789 L 2138.106 408.491 C 2117.153 382.939 2103.549 354.022 2069.541 343.807 C 2071.623 318.87 2017.565 316.695 1976.397 302.41 L 2008.739 332.811 C 2003.883 330.895 1943.541 326.567 1903.304 458.298 Z"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2088.062" cy="401.761" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2104.906" cy="420.994" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2083.79" cy="452.065" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2096.218" cy="471.397" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2072.743" cy="366.449" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2101.742" cy="377.496" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2025.102" cy="315.355" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2026.483" cy="334.688" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="1973.318" cy="347.116" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="1933.962" cy="387.162" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="1916.01" cy="434.113" r="5.921"/>
-        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2043.744" cy="362.306" r="5.921"/>
+        <path style="stroke-width: 7.38342px; fill: rgb(228, 87, 0);" d="M 1903.304 458.298 C 1898.286 477.169 1915.96 500.274 1916.241 498.402 C 1924.78 403.25 1946.194 377.85 1962.813 363.86 C 1985.198 340.458 2026.822 355.519 2042.793 370.192 C 2082.425 414.737 2076.01 497.809 2076.01 500.989 C 2075.328 513.794 2047.574 532.13 2047.549 532.038 C 2132.215 529.085 2114.61 414.381 2114.173 398.789 L 2138.106 408.491 C 2117.153 382.939 2103.549 354.022 2069.541 343.807 C 2071.623 318.87 2017.565 316.695 1976.397 302.41 L 2008.739 332.811 C 2003.883 330.895 1943.541 326.567 1903.304 458.298 Z"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2088.062" cy="401.761" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2104.906" cy="420.994" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2083.79" cy="452.065" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2096.218" cy="471.397" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2072.743" cy="366.449" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2101.742" cy="377.496" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2025.102" cy="315.355" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2026.483" cy="334.688" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="1973.318" cy="347.116" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="1933.962" cy="387.162" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="1916.01" cy="434.113" r="5.921"./>
+        <circle style="fill: rgb(255, 255, 255); stroke-width: 7.38342px;" cx="2043.744" cy="362.306" r="5.921"./>
       </g>
     </g>
     <g transform="matrix(0.196839, 0, 0, 0.196839, -47.692848, 622.74353)" style="">

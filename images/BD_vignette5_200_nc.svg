@@ -76,23 +76,23 @@
     </g>
     <g transform="matrix(0.376917, 0, 0, 0.376917, -461.127411, 993.603943)" style="">
       <title>network</title>
-      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 211.969 1057.051 L 370.045 767.245 L 101.716 374.173 L 722.123 554.082 L 1146.054 1045.075 L 1264.212 1467.625"/>
-      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 403.576 822.332 L 1155.634 1054.656 L 1611.004 1025.48"/>
-      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 410.761 743.294 L 738.889 539.712 L 760.444 269.066"/>
-      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 1159.132 891.483 L 1187.417 699.876"/>
-      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 825.112 510.97 L 962.85 488.577"/>
-      <circle style="" cx="350.574" cy="775.779" r="177.605"/>
-      <circle style="fill: rgb(239, 177, 64);" cx="350.736" cy="775.342" r="157.055"/>
-      <circle style="" cx="730.353" cy="555.957" r="178.829"/>
-      <circle style="fill: rgb(239, 177, 64);" cx="732.588" cy="554.077" r="159.409"/>
-      <circle style="" cx="1140.552" cy="1055.549" r="175.572"/>
-      <circle style="fill: rgb(239, 177, 64);" cx="1140.455" cy="1054.231" r="157.138"/>
-      <circle style="fill: rgb(140, 181, 80);" cx="231.13" cy="1057.051" r="66.245"/>
-      <circle style="fill: rgb(152, 159, 84);" cx="92.829" cy="370.505" r="66.245"/>
-      <circle style="fill: rgb(140, 105, 43);" cx="756.852" cy="253.498" r="53.072"/>
-      <circle style="fill: rgb(119, 161, 81);" cx="1612.07" cy="1022.421" r="66.245"/>
-      <circle style="fill: rgb(123, 159, 74);" cx="1261.471" cy="1468.633" r="49.479"/>
-      <circle style="fill: none;" cx="1162.819" cy="1346.857" r="66.245"/>
+      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 211.969 1057.051 L 370.045 767.245 L 101.716 374.173 L 722.123 554.082 L 1146.054 1045.075 L 1264.212 1467.625"./>
+      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 403.576 822.332 L 1155.634 1054.656 L 1611.004 1025.48"./>
+      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 410.761 743.294 L 738.889 539.712 L 760.444 269.066"./>
+      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 1159.132 891.483 L 1187.417 699.876"./>
+      <path style="fill: none; stroke: rgb(0, 0, 0); stroke-width: 4px;" d="M 825.112 510.97 L 962.85 488.577"./>
+      <circle style="" cx="350.574" cy="775.779" r="177.605"./>
+      <circle style="fill: rgb(239, 177, 64);" cx="350.736" cy="775.342" r="157.055"./>
+      <circle style="" cx="730.353" cy="555.957" r="178.829"./>
+      <circle style="fill: rgb(239, 177, 64);" cx="732.588" cy="554.077" r="159.409"./>
+      <circle style="" cx="1140.552" cy="1055.549" r="175.572"./>
+      <circle style="fill: rgb(239, 177, 64);" cx="1140.455" cy="1054.231" r="157.138"./>
+      <circle style="fill: rgb(140, 181, 80);" cx="231.13" cy="1057.051" r="66.245"./>
+      <circle style="fill: rgb(152, 159, 84);" cx="92.829" cy="370.505" r="66.245"./>
+      <circle style="fill: rgb(140, 105, 43);" cx="756.852" cy="253.498" r="53.072"./>
+      <circle style="fill: rgb(119, 161, 81);" cx="1612.07" cy="1022.421" r="66.245"./>
+      <circle style="fill: rgb(123, 159, 74);" cx="1261.471" cy="1468.633" r="49.479"./>
+      <circle style="fill: none;" cx="1162.819" cy="1346.857" r="66.245"./>
       <text transform="matrix(2.653104, 0, 0, 2.653104, 1467.932739, -3819.967041)" style="fill: rgb(51, 51, 51); font-family: &quot;Ostia Antica&quot;; font-size: 20px; white-space: pre;"><tspan x="-476.934" y="1729.91">problèmes </tspan><tspan x="-476.934" dy="1em">​</tspan><tspan>symptômes</tspan></text>
       <text transform="matrix(2.653104, 0, 0, 2.653104, 1989.686646, -4037.041748)" style="fill: rgb(51, 51, 51); font-family: &quot;Ostia Antica&quot;; font-size: 20px; white-space: pre; text-anchor: middle;"><tspan x="-476.934" y="1729.91">racines des<tspan x="-476.9339904785156" dy="1em">​</tspan></tspan>problèmes</text>
       <text transform="matrix(2.653104, 0, 0, 2.653104, 2407.101563, -3549.604492)" style="fill: rgb(51, 51, 51); font-family: &quot;Ostia Antica&quot;; font-size: 20px; white-space: pre; text-anchor: middle;"><tspan x="-476.934" y="1729.91">solutions<tspan x="-476.9339904785156" dy="1em">​</tspan>systèmiques</tspan></text>
@@ -111,30 +111,30 @@
       <circle style="stroke: rgb(0, 0, 0); fill: none; stroke-width: 7.95931px;" cx="1236.21" cy="442.379" r="308.844">
         <title>loupe 3</title>
       </circle>
-      <rect x="939.648" y="469.114" width="95.694" height="60.829" style="" transform="matrix(0.988239, -0.152915, 0.152915, 0.988239, -74.835991, 149.459686)"/>
-      <rect x="1152.549" y="649.375" width="60.087" height="86.05" style="fill: rgb(19, 30, 30);" transform="matrix(0.985965, 0.16695, -0.16695, 0.985965, 140.794479, -171.81282)" bx:origin="0.772 0.621"/>
+      <rect x="939.648" y="469.114" width="95.694" height="60.829" style="" transform="matrix(0.988239, -0.152915, 0.152915, 0.988239, -74.835991, 149.459686)"./>
+      <rect x="1152.549" y="649.375" width="60.087" height="86.05" style="fill: rgb(19, 30, 30);" transform="matrix(0.985965, 0.16695, -0.16695, 0.985965, 140.794479, -171.81282)" bx:origin="0.772 0.621"./>
     </g>
     <g transform="matrix(0.376917, 0, 0, 0.376917, -262.536163, 953.137634)" style="">
       <title>ex thème</title>
       <circle style="fill: rgb(199, 245, 222);" cx="701.556" cy="565.553" r="219.408">
         <title>theme</title>
       </circle>
-      <line style="stroke-width: 22px; fill: rgb(253, 200, 118); stroke: rgb(252, 192, 99);" x1="547.69" y1="409.821" x2="694.171" y2="571.025"/>
-      <line style="stroke-width: 22px; fill: rgb(253, 200, 118); stroke: rgb(252, 192, 99);" x1="920.722" y1="563.023" x2="693.927" y2="571.122"/>
-      <line style="stroke-width: 22px; fill: rgb(253, 200, 118); stroke: rgb(252, 192, 99);" x1="638.99" y1="775.551" x2="694.287" y2="570.581"/>
+      <line style="stroke-width: 22px; fill: rgb(253, 200, 118); stroke: rgb(252, 192, 99);" x1="547.69" y1="409.821" x2="694.171" y2="571.025"./>
+      <line style="stroke-width: 22px; fill: rgb(253, 200, 118); stroke: rgb(252, 192, 99);" x1="920.722" y1="563.023" x2="693.927" y2="571.122"./>
+      <line style="stroke-width: 22px; fill: rgb(253, 200, 118); stroke: rgb(252, 192, 99);" x1="638.99" y1="775.551" x2="694.287" y2="570.581"./>
       <text style="fill: rgb(20, 86, 53); font-family: &quot;Ostia Antica&quot;; font-size: 53.1px; white-space: pre;" x="502.793" y="609.111">vidéo</text>
       <text style="fill: rgb(20, 86, 53); font-family: &quot;Ostia Antica&quot;; font-size: 53.1px; white-space: pre;" x="655.375" y="495.614">podcast</text>
       <text transform="matrix(2.653104, 0, 0, 2.653104, 1011.102539, -3519.197998)" style="fill: rgb(20, 86, 53); font-family: &quot;Ostia Antica&quot;; font-size: 20px; white-space: pre;"><tspan x="-124.359" y="1573.52">résumé</tspan><tspan x="-124.359" dy="1em">​</tspan><tspan>+ biblio</tspan><tspan x="-124.359" dy="1em">​</tspan></text>
     </g>
     <g transform="matrix(1, 0, 0, 1, 807.217057, -305.020227)">
       <title>flèches</title>
-      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -1202.864 1576.444 C -1271.895 1569.51 -1331.672 1650.171 -1355.982 1717.035"/>
-      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -1328.047 1697.116 C -1333.634 1706.007 -1349.685 1715.872 -1355.908 1716.682 C -1358.483 1711.289 -1363.777 1692.159 -1359.69 1685.196"/>
+      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -1202.864 1576.444 C -1271.895 1569.51 -1331.672 1650.171 -1355.982 1717.035"./>
+      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -1328.047 1697.116 C -1333.634 1706.007 -1349.685 1715.872 -1355.908 1716.682 C -1358.483 1711.289 -1363.777 1692.159 -1359.69 1685.196"./>
       <text transform="matrix(1, 0, 0, 1, -1578.449951, 1106.192017)" style="fill: rgb(122, 122, 122); font-family: &quot;Ostia Antica&quot;; font-size: 20px; text-anchor: end; white-space: pre;"><tspan x="332.124" y="629.748">Climat, Inégalités, </tspan><tspan x="332.124" dy="1em">​</tspan><tspan> Politique Locale...</tspan></text>
-      <path style="fill: none; stroke-width: 2px; stroke: rgb(11, 147, 122);" d="M -712.687 1252.148 C -642.501 1464.656 -833.213 1496.83 -889.906 1550.005" transform="matrix(-0.725761, -0.687947, 0.687947, -0.725761, -2333.50326, 1871.939279)"/>
-      <path style="fill: none; stroke-width: 2px; stroke: rgb(11, 147, 122);" d="M -624.041 1344.168 C -631.95 1356.752 -654.672 1370.715 -663.481 1371.862 C -667.126 1364.229 -668.835 1327.295 -668.835 1327.295" transform="matrix(-0.274174, -0.96168, 0.96168, -0.274174, -2121.537364, 1097.931373)"/>
-      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -778.677 1721.123 C -748.717 1780.305 -713.131 1800.213 -629.708 1806.571"/>
-      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -629.263 1797.921 C -634.85 1806.812 -650.901 1816.677 -657.124 1817.487 C -659.699 1812.094 -664.993 1792.964 -660.906 1786.001" transform="matrix(-0.333536, -0.942737, 0.942737, -0.333536, -2559.813703, 1793.838681)"/>
+      <path style="fill: none; stroke-width: 2px; stroke: rgb(11, 147, 122);" d="M -712.687 1252.148 C -642.501 1464.656 -833.213 1496.83 -889.906 1550.005" transform="matrix(-0.725761, -0.687947, 0.687947, -0.725761, -2333.50326, 1871.939279)"./>
+      <path style="fill: none; stroke-width: 2px; stroke: rgb(11, 147, 122);" d="M -624.041 1344.168 C -631.95 1356.752 -654.672 1370.715 -663.481 1371.862 C -667.126 1364.229 -668.835 1327.295 -668.835 1327.295" transform="matrix(-0.274174, -0.96168, 0.96168, -0.274174, -2121.537364, 1097.931373)"./>
+      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -778.677 1721.123 C -748.717 1780.305 -713.131 1800.213 -629.708 1806.571"./>
+      <path style="fill: none; stroke-width: 2px; stroke: rgb(28, 154, 131);" d="M -629.263 1797.921 C -634.85 1806.812 -650.901 1816.677 -657.124 1817.487 C -659.699 1812.094 -664.993 1792.964 -660.906 1786.001" transform="matrix(-0.333536, -0.942737, 0.942737, -0.333536, -2559.813703, 1793.838681)"./>
       <text transform="matrix(1, 0, 0, 1, -767.499146, 1183.424316)" style="fill: rgb(122, 122, 122); font-family: &quot;Ostia Antica&quot;; font-size: 20px; text-anchor: end; white-space: pre;"><tspan x="332.124" y="629.748">Dialogue, Santé<tspan x="332.1239929199219" dy="1em">​</tspan>mentale, </tspan><tspan>Modes de<tspan x="332.1239929199219" dy="1em">​</tspan>prise de décision...</tspan></text>
       <text transform="matrix(1, 0, 0, 1, -767.202271, 732.333008)" style="fill: rgb(122, 122, 122); font-family: &quot;Ostia Antica&quot;; font-size: 20px; text-anchor: end; white-space: pre;" x="332.1239929199219" y="629.7479858398438">Rapport à <tspan x="332.1239929199219" dy="1em">​</tspan>la connaissance,<tspan x="332.1239929199219" dy="1em">​</tspan>Systèmes économiques...</text>
     </g>
